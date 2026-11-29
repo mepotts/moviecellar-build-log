@@ -1014,7 +1014,7 @@
  {
   "date": "2026-09-17",
   "candidate": "182a8d7a",
-  "outcome": "Ready to ship",
+  "outcome": "Checks passed, blocked at the final check",
   "steps_passed": 18,
   "steps_run": 18,
   "web_passed": 261,

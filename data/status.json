@@ -1,24 +1,24 @@
 {
- "last_change": "2026-11-15",
+ "last_change": "2026-11-29",
  "commits": {
-  "total": 7934,
-  "released": 3430,
-  "unreleased": 4505,
-  "claude_coauthored": 2962,
+  "total": 9864,
+  "released": 4165,
+  "unreleased": 5700,
+  "claude_coauthored": 3414,
   "first": "2026-04-12",
-  "latest": "2026-11-15"
+  "latest": "2026-11-28"
  },
  "code": {
-  "lines": 655405,
-  "files": 3027,
-  "test_and_check_lines": 345650,
-  "test_files": 985,
-  "route_handlers": 216,
-  "data_models": 96,
-  "lint_rules": 13,
+  "lines": 767800,
+  "files": 3540,
+  "test_and_check_lines": 425809,
+  "test_files": 1267,
+  "route_handlers": 229,
+  "data_models": 99,
+  "lint_rules": 14,
   "ci_jobs": 14
  },
- "worktrees": 625,
+ "worktrees": 112,
  "sprints": {
   "allocated": 197,
   "by_status": {
@@ -36,16 +36,16 @@
  },
  "release_gate": {
   "runs": 109,
-  "ready": 12,
-  "passed_not_ready": 5,
+  "ready": 11,
+  "passed_not_ready": 6,
   "blocked": 89,
   "capture_only": 2,
   "other": 1,
   "first_run": "2026-09-15"
  },
  "last_release": {
-  "date": "2026-11-15",
-  "candidate": "b4f098f8"
+  "date": "2026-11-28",
+  "candidate": "668e8f99"
  },
- "latest_candidate": "34d21405"
+ "latest_candidate": "b646f959"
 }

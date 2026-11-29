@@ -3,7 +3,9 @@
 
 Gate runs, sprint status dates, releases and desktop version tags, newest first.
 
-- 2026-11-15. Newest commit on the released branch: `b4f098f8`.
+- 2026-11-28. Newest commit on the released branch: `668e8f99`.
+- 2026-11-17. Desktop app version 0.3.19 tagged.
+- 2026-11-16. Desktop app version 0.3.18 tagged.
 - 2026-11-04. Sprint 197: Planned.
 - 2026-11-04. Sprint 196: Planned.
 - 2026-11-04. Sprint 195: Planned.
@@ -159,7 +161,7 @@ Gate runs, sprint status dates, releases and desktop version tags, newest first.
 - 2026-09-18. Sprint 104: Allocated.
 - 2026-09-18. Sprint 103, Visual release fixes from the 102b review: Shipped.
 - 2026-09-18. Sprint 102b: Complete, not released.
-- 2026-09-17. Gate run on `182a8d7a`: Ready to ship.
+- 2026-09-17. Gate run on `182a8d7a`: Checks passed, blocked at the final check.
 - 2026-09-17. Sprint 102, Continuous agent ownership and project audit: Complete, not released.
 - 2026-09-16. Gate run on `ac6f2af4`: Ready to ship.
 - 2026-09-16. Gate run on `08bf15b5`: Blocked at the Android device checks.
