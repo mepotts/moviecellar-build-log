@@ -1,9 +1,9 @@
 {
  "last_change": "2026-12-05",
  "commits": {
-  "total": 11084,
+  "total": 11093,
   "released": 4388,
-  "unreleased": 6696,
+  "unreleased": 6705,
   "claude_coauthored": 3452,
   "first": "2026-04-12",
   "latest": "2026-12-05"
@@ -18,7 +18,7 @@
   "lint_rules": 14,
   "ci_jobs": 14
  },
- "worktrees": 213,
+ "worktrees": 218,
  "sprints": {
   "allocated": 197,
   "by_status": {
