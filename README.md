@@ -5,19 +5,19 @@ MovieCellar is a movie collection app for the web and iOS, with a desktop sync a
 
 This page shows the work as it goes. A script reads the private repository every hour and rewrites this page from counts, dates and a few fixed labels.
 
-**Last change:** 2026-11-29
+**Last change:** 2026-12-05
 
 ## Now
 
-- **Commits:** 9,864 on all branches. 4,165 are released. 5,700 are on branches that are not released yet.
-- **Agent share:** 3,414 commits (35%) carry a Claude co-author line. Codex commits and merges carry no such line.
-- **Code:** 767,800 lines in 3,540 files. 55% is tests and checks.
-- **Size:** 229 route handlers, 99 data models, 1,267 test files, 14 CI jobs, 14 lint rules.
+- **Commits:** 10,953 on all branches. 4,384 are released. 6,569 are on branches that are not released yet.
+- **Agent share:** 3,452 commits (32%) carry a Claude co-author line. Codex commits and merges carry no such line.
+- **Code:** 811,746 lines in 3,713 files. 56% is tests and checks.
+- **Size:** 232 route handlers, 105 data models, 1,371 test files, 14 CI jobs, 14 lint rules.
 - **Sprints:** 197 sprint numbers allocated.
 - **Release gate:** 109 runs since 2026-09-15. 11 ended ready to ship and 89 ended blocked.
-- **Worktrees:** 112 checkouts of the repository, stale ones included. Agents work side by side in separate checkouts.
-- **Last release:** 2026-11-28, going by the newest commit on the released branch.
-- **Latest commit:** 2026-11-28.
+- **Worktrees:** 143 checkouts of the repository, stale ones included. Agents work side by side in separate checkouts.
+- **Last release:** 2026-12-04, going by the newest commit on the released branch.
+- **Latest commit:** 2026-12-04.
 
 ## Commits per week
 
@@ -69,7 +69,9 @@ The status is the one recorded in the project's sprint registry, so it can lag t
 
 ## Latest events
 
-- 2026-11-28. Newest commit on the released branch: `668e8f99`.
+- 2026-12-04. Newest commit on the released branch: `7a97ae80`.
+- 2026-12-02. Desktop app version 0.3.21 tagged.
+- 2026-12-02. Desktop app version 0.3.20 tagged.
 - 2026-11-17. Desktop app version 0.3.19 tagged.
 - 2026-11-16. Desktop app version 0.3.18 tagged.
 - 2026-11-04. Sprint 197: Planned.
@@ -79,8 +81,6 @@ The status is the one recorded in the project's sprint registry, so it can lag t
 - 2026-11-02. Sprint 177: Merged.
 - 2026-11-02. Sprint 176: Merged.
 - 2026-11-02. Sprint 175: Merged.
-- 2026-11-02. Sprint 174: Merged.
-- 2026-11-02. Sprint 172: Merged.
 
 The full list is in [log.md](log.md).
 
