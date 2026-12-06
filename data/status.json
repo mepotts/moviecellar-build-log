@@ -18,7 +18,7 @@
   "lint_rules": 14,
   "ci_jobs": 14
  },
- "worktrees": 263,
+ "worktrees": 269,
  "sprints": {
   "allocated": 197,
   "by_status": {
