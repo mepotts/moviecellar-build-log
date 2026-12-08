@@ -5,7 +5,7 @@ MovieCellar is a movie collection app for the web and iOS, with a desktop sync a
 
 This page shows the work as it goes. A script reads the private repository every hour and rewrites this page from counts, dates and a few fixed labels.
 
-**Last change:** 2026-12-07
+**Last change:** 2026-12-08
 
 ## Now
 
@@ -15,7 +15,7 @@ This page shows the work as it goes. A script reads the private repository every
 - **Size:** 230 route handlers, 104 data models, 1,369 test files, 14 CI jobs, 14 lint rules.
 - **Sprints:** 197 sprint numbers allocated.
 - **Release gate:** 109 runs since 2026-09-15. 11 ended ready to ship and 89 ended blocked.
-- **Worktrees:** 346 checkouts of the repository, stale ones included. Agents work side by side in separate checkouts.
+- **Worktrees:** 347 checkouts of the repository, stale ones included. Agents work side by side in separate checkouts.
 - **Last release:** 2026-12-07, going by the newest commit on the released branch.
 - **Latest commit:** 2026-12-07.
 

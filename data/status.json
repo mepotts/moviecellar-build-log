@@ -1,5 +1,5 @@
 {
- "last_change": "2026-12-07",
+ "last_change": "2026-12-08",
  "commits": {
   "total": 11248,
   "released": 4407,
@@ -18,7 +18,7 @@
   "lint_rules": 14,
   "ci_jobs": 14
  },
- "worktrees": 346,
+ "worktrees": 347,
  "sprints": {
   "allocated": 197,
   "by_status": {
