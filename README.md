@@ -15,7 +15,7 @@ This page shows the work as it goes. A script reads the private repository every
 - **Size:** 230 route handlers, 104 data models, 1,371 test files, 14 CI jobs, 14 lint rules.
 - **Sprints:** 197 sprint numbers allocated.
 - **Release gate:** 109 runs since 2026-09-15. 11 ended ready to ship and 89 ended blocked.
-- **Worktrees:** 377 checkouts of the repository, stale ones included. Agents work side by side in separate checkouts.
+- **Worktrees:** 375 checkouts of the repository, stale ones included. Agents work side by side in separate checkouts.
 - **Last release:** 2026-12-09, going by the newest commit on the released branch.
 - **Latest commit:** 2026-12-09.
 
