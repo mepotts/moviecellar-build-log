@@ -3,7 +3,7 @@
 
 Gate runs, sprint status dates, releases and desktop version tags, newest first.
 
-- 2026-12-10. Newest commit on the released branch: `41fc3374`.
+- 2026-12-10. Newest commit on the released branch: `1fc15b1e`.
 - 2026-12-02. Desktop app version 0.3.21 tagged.
 - 2026-12-02. Desktop app version 0.3.20 tagged.
 - 2026-11-17. Desktop app version 0.3.19 tagged.
