@@ -5,13 +5,13 @@ MovieCellar is a movie collection app for the web and iOS, with a desktop sync a
 
 This page shows the work as it goes. A script reads the private repository every hour and rewrites this page from counts, dates and a few fixed labels.
 
-**Last change:** 2026-12-09
+**Last change:** 2026-12-10
 
 ## Now
 
-- **Commits:** 11,311 on all branches. 4,452 are released. 6,859 are on branches that are not released yet.
-- **Agent share:** 3,484 commits (31%) carry a Claude co-author line. Codex commits and merges carry no such line.
-- **Code:** 813,607 lines in 3,716 files. 56% is tests and checks.
+- **Commits:** 11,313 on all branches. 4,457 are released. 6,856 are on branches that are not released yet.
+- **Agent share:** 3,485 commits (31%) carry a Claude co-author line. Codex commits and merges carry no such line.
+- **Code:** 813,672 lines in 3,716 files. 56% is tests and checks.
 - **Size:** 230 route handlers, 104 data models, 1,374 test files, 14 CI jobs, 14 lint rules.
 - **Sprints:** 197 sprint numbers allocated.
 - **Release gate:** 109 runs since 2026-09-15. 11 ended ready to ship and 89 ended blocked.
@@ -69,7 +69,7 @@ The status is the one recorded in the project's sprint registry, so it can lag t
 
 ## Latest events
 
-- 2026-12-09. Newest commit on the released branch: `df95523c`.
+- 2026-12-09. Newest commit on the released branch: `329f31aa`.
 - 2026-12-02. Desktop app version 0.3.21 tagged.
 - 2026-12-02. Desktop app version 0.3.20 tagged.
 - 2026-11-17. Desktop app version 0.3.19 tagged.
