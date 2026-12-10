@@ -9,13 +9,13 @@ This page shows the work as it goes. A script reads the private repository every
 
 ## Now
 
-- **Commits:** 11,343 on all branches. 4,494 are released. 6,849 are on branches that are not released yet.
-- **Agent share:** 3,511 commits (31%) carry a Claude co-author line. Codex commits and merges carry no such line.
-- **Code:** 814,861 lines in 3,719 files. 56% is tests and checks.
-- **Size:** 230 route handlers, 104 data models, 1,375 test files, 14 CI jobs, 14 lint rules.
+- **Commits:** 11,350 on all branches. 4,500 are released. 6,850 are on branches that are not released yet.
+- **Agent share:** 3,517 commits (31%) carry a Claude co-author line. Codex commits and merges carry no such line.
+- **Code:** 816,094 lines in 3,721 files. 56% is tests and checks.
+- **Size:** 230 route handlers, 104 data models, 1,377 test files, 14 CI jobs, 14 lint rules.
 - **Sprints:** 197 sprint numbers allocated.
 - **Release gate:** 109 runs since 2026-09-15. 11 ended ready to ship and 89 ended blocked.
-- **Worktrees:** 376 checkouts of the repository, stale ones included. Agents work side by side in separate checkouts.
+- **Worktrees:** 375 checkouts of the repository, stale ones included. Agents work side by side in separate checkouts.
 - **Last release:** 2026-12-10, going by the newest commit on the released branch.
 - **Latest commit:** 2026-12-10.
 
@@ -69,7 +69,7 @@ The status is the one recorded in the project's sprint registry, so it can lag t
 
 ## Latest events
 
-- 2026-12-10. Newest commit on the released branch: `1fc15b1e`.
+- 2026-12-10. Newest commit on the released branch: `d9a2ecf2`.
 - 2026-12-02. Desktop app version 0.3.21 tagged.
 - 2026-12-02. Desktop app version 0.3.20 tagged.
 - 2026-11-17. Desktop app version 0.3.19 tagged.
