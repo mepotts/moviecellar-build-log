@@ -1,10 +1,10 @@
 {
  "last_change": "2026-12-10",
  "commits": {
-  "total": 11350,
+  "total": 11356,
   "released": 4500,
-  "unreleased": 6850,
-  "claude_coauthored": 3517,
+  "unreleased": 6856,
+  "claude_coauthored": 3523,
   "first": "2026-04-12",
   "latest": "2026-12-10"
  },
@@ -18,7 +18,7 @@
   "lint_rules": 14,
   "ci_jobs": 14
  },
- "worktrees": 375,
+ "worktrees": 377,
  "sprints": {
   "allocated": 197,
   "by_status": {
@@ -47,5 +47,5 @@
   "date": "2026-12-10",
   "candidate": "d9a2ecf2"
  },
- "latest_candidate": "7f0b544a"
+ "latest_candidate": "5cb54afa"
 }
