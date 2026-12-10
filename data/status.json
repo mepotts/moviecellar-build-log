@@ -1,17 +1,17 @@
 {
  "last_change": "2026-12-10",
  "commits": {
-  "total": 11321,
+  "total": 11324,
   "released": 4465,
-  "unreleased": 6856,
-  "claude_coauthored": 3492,
+  "unreleased": 6859,
+  "claude_coauthored": 3495,
   "first": "2026-04-12",
   "latest": "2026-12-10"
  },
  "code": {
-  "lines": 814117,
+  "lines": 814191,
   "files": 3717,
-  "test_and_check_lines": 458726,
+  "test_and_check_lines": 458783,
   "test_files": 1375,
   "route_handlers": 230,
   "data_models": 104,
@@ -47,5 +47,5 @@
   "date": "2026-12-09",
   "candidate": "e3455d73"
  },
- "latest_candidate": "c516ad5e"
+ "latest_candidate": "c37e7dab"
 }
