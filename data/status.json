@@ -1,10 +1,10 @@
 {
  "last_change": "2026-12-11",
  "commits": {
-  "total": 11475,
+  "total": 11476,
   "released": 4567,
-  "unreleased": 6908,
-  "claude_coauthored": 3637,
+  "unreleased": 6909,
+  "claude_coauthored": 3638,
   "first": "2026-04-12",
   "latest": "2026-12-11"
  },
@@ -47,5 +47,5 @@
   "date": "2026-12-11",
   "candidate": "f258b1fe"
  },
- "latest_candidate": "ae2c2828"
+ "latest_candidate": "4058f66a"
 }
