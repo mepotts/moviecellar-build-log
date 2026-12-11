@@ -1,24 +1,24 @@
 {
  "last_change": "2026-12-11",
  "commits": {
-  "total": 11394,
+  "total": 11402,
   "released": 4537,
-  "unreleased": 6857,
-  "claude_coauthored": 3557,
+  "unreleased": 6865,
+  "claude_coauthored": 3565,
   "first": "2026-04-12",
   "latest": "2026-12-11"
  },
  "code": {
-  "lines": 817754,
-  "files": 3724,
-  "test_and_check_lines": 461847,
-  "test_files": 1379,
+  "lines": 818556,
+  "files": 3728,
+  "test_and_check_lines": 462769,
+  "test_files": 1381,
   "route_handlers": 230,
   "data_models": 104,
   "lint_rules": 14,
   "ci_jobs": 14
  },
- "worktrees": 380,
+ "worktrees": 381,
  "sprints": {
   "allocated": 197,
   "by_status": {
@@ -47,5 +47,5 @@
   "date": "2026-12-10",
   "candidate": "2e74dd88"
  },
- "latest_candidate": "022ab7f1"
+ "latest_candidate": "33e7672e"
 }
