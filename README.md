@@ -9,9 +9,9 @@ This page shows the work as it goes. A script reads the private repository every
 
 ## Now
 
-- **Commits:** 11,528 on all branches. 4,641 are released. 6,887 are on branches that are not released yet.
-- **Agent share:** 3,688 commits (32%) carry a Claude co-author line. Codex commits and merges carry no such line.
-- **Code:** 831,945 lines in 3,763 files. 57% is tests and checks.
+- **Commits:** 11,539 on all branches. 4,660 are released. 6,879 are on branches that are not released yet.
+- **Agent share:** 3,698 commits (32%) carry a Claude co-author line. Codex commits and merges carry no such line.
+- **Code:** 832,242 lines in 3,763 files. 57% is tests and checks.
 - **Size:** 232 route handlers, 114 data models, 1,399 test files, 14 CI jobs, 14 lint rules.
 - **Sprints:** 197 sprint numbers allocated.
 - **Release gate:** 109 runs since 2026-09-15. 11 ended ready to ship and 89 ended blocked.
@@ -69,7 +69,7 @@ The status is the one recorded in the project's sprint registry, so it can lag t
 
 ## Latest events
 
-- 2026-12-12. Newest commit on the released branch: `7faaa5c3`.
+- 2026-12-12. Newest commit on the released branch: `18b33a80`.
 - 2026-12-02. Desktop app version 0.3.21 tagged.
 - 2026-12-02. Desktop app version 0.3.20 tagged.
 - 2026-11-17. Desktop app version 0.3.19 tagged.
