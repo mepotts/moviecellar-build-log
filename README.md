@@ -9,8 +9,8 @@ This page shows the work as it goes. A script reads the private repository every
 
 ## Now
 
-- **Commits:** 11,516 on all branches. 4,641 are released. 6,875 are on branches that are not released yet.
-- **Agent share:** 3,676 commits (32%) carry a Claude co-author line. Codex commits and merges carry no such line.
+- **Commits:** 11,528 on all branches. 4,641 are released. 6,887 are on branches that are not released yet.
+- **Agent share:** 3,688 commits (32%) carry a Claude co-author line. Codex commits and merges carry no such line.
 - **Code:** 831,945 lines in 3,763 files. 57% is tests and checks.
 - **Size:** 232 route handlers, 114 data models, 1,399 test files, 14 CI jobs, 14 lint rules.
 - **Sprints:** 197 sprint numbers allocated.

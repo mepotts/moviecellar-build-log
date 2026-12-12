@@ -1,10 +1,10 @@
 {
  "last_change": "2026-12-12",
  "commits": {
-  "total": 11516,
+  "total": 11528,
   "released": 4641,
-  "unreleased": 6875,
-  "claude_coauthored": 3676,
+  "unreleased": 6887,
+  "claude_coauthored": 3688,
   "first": "2026-04-12",
   "latest": "2026-12-12"
  },
